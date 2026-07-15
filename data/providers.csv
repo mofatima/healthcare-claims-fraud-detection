@@ -1,0 +1,301 @@
+provider_id,specialty
+PRV00000,Gastroenterology
+PRV00001,Ophthalmology
+PRV00002,Primary Care
+PRV00003,Gastroenterology
+PRV00004,Physical Therapy
+PRV00005,Gastroenterology
+PRV00006,Endocrinology
+PRV00007,Physical Therapy
+PRV00008,Neurology
+PRV00009,Ophthalmology
+PRV00010,Radiology
+PRV00011,Primary Care
+PRV00012,Orthopedics
+PRV00013,Endocrinology
+PRV00014,Dermatology
+PRV00015,Radiology
+PRV00016,Orthopedics
+PRV00017,Physical Therapy
+PRV00018,Dermatology
+PRV00019,Cardiology
+PRV00020,Cardiology
+PRV00021,Endocrinology
+PRV00022,Cardiology
+PRV00023,Dermatology
+PRV00024,Dermatology
+PRV00025,Ophthalmology
+PRV00026,Radiology
+PRV00027,Primary Care
+PRV00028,Neurology
+PRV00029,Gastroenterology
+PRV00030,Cardiology
+PRV00031,Endocrinology
+PRV00032,Cardiology
+PRV00033,Gastroenterology
+PRV00034,Radiology
+PRV00035,Ophthalmology
+PRV00036,Dermatology
+PRV00037,Ophthalmology
+PRV00038,Physical Therapy
+PRV00039,Cardiology
+PRV00040,Primary Care
+PRV00041,Physical Therapy
+PRV00042,Radiology
+PRV00043,Cardiology
+PRV00044,Physical Therapy
+PRV00045,Cardiology
+PRV00046,Endocrinology
+PRV00047,Radiology
+PRV00048,Neurology
+PRV00049,Dermatology
+PRV00050,Orthopedics
+PRV00051,Dermatology
+PRV00052,Dermatology
+PRV00053,Physical Therapy
+PRV00054,Radiology
+PRV00055,Cardiology
+PRV00056,Ophthalmology
+PRV00057,Orthopedics
+PRV00058,Gastroenterology
+PRV00059,Physical Therapy
+PRV00060,Orthopedics
+PRV00061,Neurology
+PRV00062,Endocrinology
+PRV00063,Radiology
+PRV00064,Gastroenterology
+PRV00065,Physical Therapy
+PRV00066,Dermatology
+PRV00067,Primary Care
+PRV00068,Physical Therapy
+PRV00069,Primary Care
+PRV00070,Dermatology
+PRV00071,Endocrinology
+PRV00072,Radiology
+PRV00073,Cardiology
+PRV00074,Physical Therapy
+PRV00075,Ophthalmology
+PRV00076,Dermatology
+PRV00077,Physical Therapy
+PRV00078,Neurology
+PRV00079,Endocrinology
+PRV00080,Neurology
+PRV00081,Orthopedics
+PRV00082,Radiology
+PRV00083,Orthopedics
+PRV00084,Physical Therapy
+PRV00085,Gastroenterology
+PRV00086,Gastroenterology
+PRV00087,Radiology
+PRV00088,Ophthalmology
+PRV00089,Endocrinology
+PRV00090,Ophthalmology
+PRV00091,Endocrinology
+PRV00092,Dermatology
+PRV00093,Physical Therapy
+PRV00094,Orthopedics
+PRV00095,Gastroenterology
+PRV00096,Neurology
+PRV00097,Cardiology
+PRV00098,Primary Care
+PRV00099,Cardiology
+PRV00100,Orthopedics
+PRV00101,Orthopedics
+PRV00102,Endocrinology
+PRV00103,Ophthalmology
+PRV00104,Cardiology
+PRV00105,Endocrinology
+PRV00106,Endocrinology
+PRV00107,Ophthalmology
+PRV00108,Neurology
+PRV00109,Gastroenterology
+PRV00110,Radiology
+PRV00111,Gastroenterology
+PRV00112,Primary Care
+PRV00113,Cardiology
+PRV00114,Gastroenterology
+PRV00115,Radiology
+PRV00116,Dermatology
+PRV00117,Cardiology
+PRV00118,Radiology
+PRV00119,Endocrinology
+PRV00120,Orthopedics
+PRV00121,Neurology
+PRV00122,Primary Care
+PRV00123,Radiology
+PRV00124,Gastroenterology
+PRV00125,Orthopedics
+PRV00126,Gastroenterology
+PRV00127,Cardiology
+PRV00128,Radiology
+PRV00129,Gastroenterology
+PRV00130,Ophthalmology
+PRV00131,Physical Therapy
+PRV00132,Orthopedics
+PRV00133,Dermatology
+PRV00134,Orthopedics
+PRV00135,Gastroenterology
+PRV00136,Gastroenterology
+PRV00137,Primary Care
+PRV00138,Ophthalmology
+PRV00139,Dermatology
+PRV00140,Neurology
+PRV00141,Primary Care
+PRV00142,Cardiology
+PRV00143,Dermatology
+PRV00144,Radiology
+PRV00145,Physical Therapy
+PRV00146,Primary Care
+PRV00147,Physical Therapy
+PRV00148,Ophthalmology
+PRV00149,Cardiology
+PRV00150,Cardiology
+PRV00151,Neurology
+PRV00152,Cardiology
+PRV00153,Gastroenterology
+PRV00154,Orthopedics
+PRV00155,Orthopedics
+PRV00156,Neurology
+PRV00157,Gastroenterology
+PRV00158,Orthopedics
+PRV00159,Radiology
+PRV00160,Gastroenterology
+PRV00161,Ophthalmology
+PRV00162,Endocrinology
+PRV00163,Physical Therapy
+PRV00164,Gastroenterology
+PRV00165,Physical Therapy
+PRV00166,Radiology
+PRV00167,Endocrinology
+PRV00168,Dermatology
+PRV00169,Neurology
+PRV00170,Gastroenterology
+PRV00171,Neurology
+PRV00172,Cardiology
+PRV00173,Physical Therapy
+PRV00174,Physical Therapy
+PRV00175,Cardiology
+PRV00176,Dermatology
+PRV00177,Primary Care
+PRV00178,Ophthalmology
+PRV00179,Gastroenterology
+PRV00180,Physical Therapy
+PRV00181,Ophthalmology
+PRV00182,Physical Therapy
+PRV00183,Primary Care
+PRV00184,Cardiology
+PRV00185,Primary Care
+PRV00186,Physical Therapy
+PRV00187,Cardiology
+PRV00188,Primary Care
+PRV00189,Dermatology
+PRV00190,Cardiology
+PRV00191,Gastroenterology
+PRV00192,Physical Therapy
+PRV00193,Radiology
+PRV00194,Neurology
+PRV00195,Physical Therapy
+PRV00196,Gastroenterology
+PRV00197,Orthopedics
+PRV00198,Ophthalmology
+PRV00199,Ophthalmology
+PRV00200,Neurology
+PRV00201,Physical Therapy
+PRV00202,Neurology
+PRV00203,Endocrinology
+PRV00204,Physical Therapy
+PRV00205,Cardiology
+PRV00206,Cardiology
+PRV00207,Endocrinology
+PRV00208,Dermatology
+PRV00209,Endocrinology
+PRV00210,Endocrinology
+PRV00211,Neurology
+PRV00212,Primary Care
+PRV00213,Cardiology
+PRV00214,Primary Care
+PRV00215,Endocrinology
+PRV00216,Dermatology
+PRV00217,Cardiology
+PRV00218,Physical Therapy
+PRV00219,Physical Therapy
+PRV00220,Physical Therapy
+PRV00221,Gastroenterology
+PRV00222,Neurology
+PRV00223,Orthopedics
+PRV00224,Endocrinology
+PRV00225,Orthopedics
+PRV00226,Radiology
+PRV00227,Neurology
+PRV00228,Physical Therapy
+PRV00229,Cardiology
+PRV00230,Neurology
+PRV00231,Gastroenterology
+PRV00232,Cardiology
+PRV00233,Primary Care
+PRV00234,Gastroenterology
+PRV00235,Primary Care
+PRV00236,Cardiology
+PRV00237,Physical Therapy
+PRV00238,Orthopedics
+PRV00239,Endocrinology
+PRV00240,Neurology
+PRV00241,Neurology
+PRV00242,Physical Therapy
+PRV00243,Endocrinology
+PRV00244,Primary Care
+PRV00245,Orthopedics
+PRV00246,Endocrinology
+PRV00247,Primary Care
+PRV00248,Endocrinology
+PRV00249,Radiology
+PRV00250,Neurology
+PRV00251,Radiology
+PRV00252,Endocrinology
+PRV00253,Gastroenterology
+PRV00254,Neurology
+PRV00255,Orthopedics
+PRV00256,Physical Therapy
+PRV00257,Radiology
+PRV00258,Physical Therapy
+PRV00259,Primary Care
+PRV00260,Ophthalmology
+PRV00261,Gastroenterology
+PRV00262,Primary Care
+PRV00263,Dermatology
+PRV00264,Primary Care
+PRV00265,Primary Care
+PRV00266,Ophthalmology
+PRV00267,Neurology
+PRV00268,Gastroenterology
+PRV00269,Gastroenterology
+PRV00270,Orthopedics
+PRV00271,Primary Care
+PRV00272,Gastroenterology
+PRV00273,Cardiology
+PRV00274,Orthopedics
+PRV00275,Cardiology
+PRV00276,Ophthalmology
+PRV00277,Cardiology
+PRV00278,Physical Therapy
+PRV00279,Endocrinology
+PRV00280,Cardiology
+PRV00281,Ophthalmology
+PRV00282,Physical Therapy
+PRV00283,Ophthalmology
+PRV00284,Ophthalmology
+PRV00285,Primary Care
+PRV00286,Ophthalmology
+PRV00287,Cardiology
+PRV00288,Endocrinology
+PRV00289,Ophthalmology
+PRV00290,Ophthalmology
+PRV00291,Gastroenterology
+PRV00292,Dermatology
+PRV00293,Radiology
+PRV00294,Physical Therapy
+PRV00295,Dermatology
+PRV00296,Physical Therapy
+PRV00297,Radiology
+PRV00298,Endocrinology
+PRV00299,Orthopedics

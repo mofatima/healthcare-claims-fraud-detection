@@ -1,0 +1,26 @@
+,importance
+amount_vs_code_median_ratio,0.3708297284535818
+same_day_same_provider_claims,0.33080648466217527
+provider_amount_std,0.08759998300225287
+provider_avg_amount,0.08345992878801686
+claim_amount,0.054305832514236006
+provider_claim_count,0.020355960507729906
+specialty_Endocrinology,0.012803794863294063
+bene_claim_count,0.011885469887130292
+specialty_Orthopedics,0.005730357046648687
+specialty_Dermatology,0.005042093888299814
+specialty_Physical Therapy,0.0032416064494750554
+age,0.002357039155574237
+specialty_Primary Care,0.002335699146966145
+specialty_Ophthalmology,0.0019664972235649714
+chronic_conditions,0.0014614995441280404
+specialty_Gastroenterology,0.001414455847780308
+specialty_Radiology,0.000902238725955809
+specialty_Neurology,0.0007711416630216823
+sex_M,0.0005067636340811265
+claim_type_Outpatient,0.0004455129949632449
+place_of_service_Inpatient Hospital,0.00040831343629673127
+place_of_service_Outpatient Hospital,0.00036322220224825874
+place_of_service_Office,0.00036279164553506486
+place_of_service_Skilled Nursing Facility,0.00036219582710263036
+claim_type_Inpatient,0.00028138888994103003

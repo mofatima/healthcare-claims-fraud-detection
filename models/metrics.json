@@ -1,0 +1,34 @@
+{
+  "random_forest": {
+    "precision": 0.8729,
+    "recall": 0.9785,
+    "f1": 0.9227,
+    "roc_auc": 0.9972,
+    "confusion_matrix": [
+      [
+        12789,
+        259
+      ],
+      [
+        39,
+        1779
+      ]
+    ]
+  },
+  "xgboost": {
+    "precision": 0.8739,
+    "recall": 0.9681,
+    "f1": 0.9186,
+    "roc_auc": 0.9975,
+    "confusion_matrix": [
+      [
+        12794,
+        254
+      ],
+      [
+        58,
+        1760
+      ]
+    ]
+  }
+}
